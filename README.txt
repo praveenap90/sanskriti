@@ -5,6 +5,3 @@ HOW TO PUBLISH (GitHub Pages)
 4. For your own domain: in Pages settings enter the domain, tick Enforce HTTPS, and add the DNS records GitHub shows at your domain registrar.
 Later: to add a new verse to Soundarya Lahari, replace soundarya-lahari/index.html with the updated file.
 
-HOME BUTTON FOR THE GITA PAGE
-Open gita/index.html in a text editor. Right after the <body> tag add this line:
-<nav style="padding:12px 16px"><a href="../" style="color:#5A1626;font-weight:600;text-decoration:none;border:1px solid #ccb;border-radius:999px;padding:8px 14px;background:#FFFCF3">← Home</a></nav>
